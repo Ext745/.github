@@ -14,7 +14,8 @@ Readers should learn what the project does and how to use it, not how it was mad
 leaving out what doesn't apply:
 
 1. **What it is**: one paragraph, what it does and for which hardware or software.
-2. **Maturity line**: `**Maturity:** ... · **Tested on:** ... · **Soak time:** ...`.
+2. **Maturity line**: `**Maturity:** ... · **Tested on:** ... · **Soak time:** ...`, and a
+   link to `STATUS.md` for the current state.
 3. **Supported targets**: one table if there is more than one board, device or platform. A repo
    with several parts is **one project with one README**, one column or section per part.
 4. **What it fixes**: each item starts with what a user of the original sees (the symptom), then
@@ -22,11 +23,14 @@ leaving out what doesn't apply:
 5. **New features**.
 6. **Reusable parts**: code others can take on its own (drivers, libraries, tools, simulators),
    with its licence. Work that is useful outside the project is named here, not buried.
-7. **Build, install, run**: the minimum steps, per target.
+7. **Build, install, run**: the minimum steps, per target, and the target hardware in a line or
+   two, with a link to `docs/hardware.md` (or the per-target docs).
 8. **Tests**: a summary by duration and count (hours, cycles, runs, failures), with a link to
    `TESTING.md`.
-9. **Roadmap** (short), **licence**, **credits**, a **documentation table**, and the "How this
-   project is built" section.
+9. The "How this project is built" section, a **documentation table** (the repository map),
+   a short **roadmap**, the **licence** and **credits**.
+
+The project template's README has a placeholder for each of these.
 
 ## 2. How it was made goes in separate docs
 
