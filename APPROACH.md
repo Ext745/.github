@@ -45,7 +45,8 @@ Only I set a level above `experimental`, and only on the basis of logged hardwar
 4. **Write GOAL.md:** goal, constraints, non-goals, acceptance criteria, reference links.
 5. **Agent-led exploration with human steering.** The agent keeps STATUS.md current and records direction changes as decisions.
 6. **Verification gates:** automated tests (CI), then real-hardware runs, then long-duration soak.
-7. **Publish with an honest maturity label.**
+7. **Documentation review** ([DOCS_REVIEW.md](DOCS_REVIEW.md)): the README says what the code does, fixes and offers; how it was made goes in separate docs; every claim is checked against the code and the test records. Before going public, before each release, and after a large feature.
+8. **Publish with an honest maturity label.**
 
 Most repos start private and go public later. Secret and personal-data scanning runs from the first commit regardless, because history goes public with the repo.
 
