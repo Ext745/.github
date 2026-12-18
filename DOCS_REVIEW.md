@@ -24,7 +24,7 @@ leaving out what doesn't apply:
    with its licence. Work that is useful outside the project is named here, not buried.
 7. **Build, install, run**: the minimum steps, per target.
 8. **Tests**: a summary by duration and count (hours, cycles, runs, failures), with a link to
-   `TESTING.md` or `docs/testing.md`.
+   `TESTING.md`.
 9. **Roadmap** (short), **licence**, **credits**, a **documentation table**, and the "How this
    project is built" section.
 
@@ -32,7 +32,7 @@ leaving out what doesn't apply:
 
 | Content | Where |
 |---|---|
-| Test approach, criteria, results, how to rerun them | `TESTING.md` / `docs/testing.md` |
+| Test approach, rigs, soak log, criteria, results, how to rerun them | `TESTING.md` (root, one file) |
 | Development approach, clean-room or sourcing rules, AI use | `docs/development.md` (or the central APPROACH.md) |
 | Facts found that aren't in the datasheets or specs | `docs/findings.md` (or a topic name) |
 | History in order, including dead ends | `docs/journey.md` |
@@ -53,7 +53,8 @@ A date says nothing to a reader a year later; a duration, count or rate does.
   "reviewed on ...", "PASS 2025-03-01").
 - Give **durations and counts** with every result instead.
 - Dates belong only in `docs/journey.md`, `CHANGELOG.md`, decision records, the `STATUS.md`
-  "Updated" stamp, and record IDs (folder names such as `validation/soak-2025-03-01`).
+  "Updated" stamp, the log tables in `TESTING.md` (soak log, session log), and record IDs (folder
+  names such as `validation/soak-2025-03-01`).
 
 ## 4. Inventory: nothing left out
 
