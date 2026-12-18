@@ -8,6 +8,7 @@ GitHub automatically uses the community-health files here (`CONTRIBUTING.md`, `S
 |---|---|
 | [APPROACH.md](APPROACH.md) | How my projects are built: AI-led, human-directed, real-hardware tested |
 | [AI_POLICY.md](AI_POLICY.md) | AI usage, contribution rules, conduct in other projects |
+| [DOCS_REVIEW.md](DOCS_REVIEW.md) | The documentation review every repo gets before going public, before each release, and after a large feature |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
 | [SECURITY.md](SECURITY.md) | Reporting vulnerabilities privately |
 | [SUPPORT.md](SUPPORT.md) | What to expect |
