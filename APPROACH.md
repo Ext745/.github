@@ -27,6 +27,12 @@ Long runs on real hardware catch what short tests and simulations never will:
 
 Every run is recorded by a soak logger and listed in the repo's `TESTING.md` with hardware, commit, configuration, duration, and result, plus the raw time-series data in `tests/soak/logs/`. The claim can be checked, not just asserted.
 
+## Fix it where it lives
+When a fault is in a device or its firmware, the fix goes there first. A firmware fix helps everyone who owns the
+device; a host-side workaround (driver quirk, kernel patch, bench script) only helps the hosts that carry it.
+Workarounds are fine as a stopgap or as a diagnostic tool, but they are labelled as workarounds, and the device-side
+route is tried before settling on one.
+
 ## Maturity levels
 | Label | Meaning |
 |---|---|
